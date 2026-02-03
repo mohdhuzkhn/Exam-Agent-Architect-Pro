@@ -1,0 +1,9 @@
+streamlit
+google-generativeai
+docxtpl
+pypdf
+python-dotenv
+python-docx
+pandas
+openpyxl
+Pillow
